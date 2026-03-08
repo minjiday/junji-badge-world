@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "준지 인생 트래킹 뱃지월드",
+    "slug": "junji-badge-world",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.minjispace.junjibadgeworld"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
