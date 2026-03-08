@@ -1,9 +1,69 @@
 # 준지 인생 트래킹 뱃지월드
 
-React Native + Expo + TypeScript로 만든 개인용 성장 트래커 앱입니다.  
-절약, 공부, 운동, 독서, 생활습관 행동을 기록하고 가상의 성취 보상금으로 시각화해, "나는 오늘도 미래를 위해 잘 살았다"는 감각을 남기도록 설계했습니다.
+<p align="center">
+  하루의 좋은 선택을 기록하고,<br />
+  가상의 성취 보상금으로 성장 흐름을 눈에 보이게 만드는 개인용 트래커 앱
+</p>
 
-## 기술 스택
+<p align="center">
+  <img src="https://img.shields.io/badge/Expo-51-111111?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" />
+  <img src="https://img.shields.io/badge/React_Native-0.74-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/TypeScript-5.3-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/AsyncStorage-Local_First-2F2F2F?style=for-the-badge" alt="AsyncStorage" />
+</p>
+
+<p align="center">
+  <a href="#preview">Preview</a> •
+  <a href="#about-the-app">About</a> •
+  <a href="#core-features">Core Features</a> •
+  <a href="#tech-stack">Tech Stack</a> •
+  <a href="#getting-started">Getting Started</a>
+</p>
+
+## Preview
+
+| Home | Today | History |
+| --- | --- | --- |
+| <img src="./assets/screenshots/home.png" alt="Home Screen" width="220" /> | <img src="./assets/screenshots/today.png" alt="Today Screen" width="220" /> | <img src="./assets/screenshots/history.png" alt="History Screen" width="220" /> |
+
+| Badges | Reports |
+| --- | --- |
+| <img src="./assets/screenshots/badges.png" alt="Badges Screen" width="220" /> | <img src="./assets/screenshots/reports.png" alt="Reports Screen" width="220" /> |
+
+## About The App
+
+`준지 인생 트래킹 뱃지월드`는 절약, 공부, 운동, 독서, 생활습관 같은 행동을 기록하고, 그 선택을 가상의 보상금으로 환산해 성취감을 시각화하는 앱입니다.
+
+일반적인 가계부처럼 실제 돈의 흐름을 추적하는 제품이 아니라, "오늘도 미래를 위해 잘 살았다"는 감각을 남기기 위한 자기 강화형 기록 경험에 초점을 맞췄습니다.
+
+## Core Features
+
+- 오늘 누적 보상금, 목표 달성 여부, streak를 홈에서 바로 확인할 수 있습니다.
+- 행동 카테고리별 빠른 체크와 메모 기록으로 하루의 좋은 선택을 가볍게 남길 수 있습니다.
+- 월간 캘린더와 날짜별 상세 기록으로 흐름을 되돌아볼 수 있습니다.
+- 업적 시스템으로 획득한 배지와 잠긴 배지를 함께 보며 다음 목표를 세울 수 있습니다.
+- 월간 리포트에서 카테고리별 합계, 가장 많이 한 행동, 최고 streak를 요약해서 보여줍니다.
+- 모든 데이터는 `AsyncStorage`에 저장되어 앱을 껐다 켜도 기록이 유지됩니다.
+
+## Screen Flow
+
+| Screen | Description |
+| --- | --- |
+| Home | 오늘의 성취, 목표 진행률, 빠른 기록 진입 버튼, 주간 및 월간 요약을 보여줍니다. |
+| Today | 행동 템플릿을 카테고리별로 정리해 빠르게 기록하고 오늘 남긴 로그를 바로 수정할 수 있습니다. |
+| History | 월별 캘린더와 날짜별 로그 목록으로 얼마나 꾸준했는지 확인할 수 있습니다. |
+| Badges | 잠긴 배지와 획득 배지를 함께 보여주며 다음 도전 과제를 제시합니다. |
+| Reports | 월간 누적 보상금, 카테고리 차트, TOP 행동, 최고 streak를 요약합니다. |
+| Settings | 목표 수치, 카테고리, 다크 모드, 초기화 옵션을 관리합니다. |
+
+## Why This App
+
+- 기록을 단순 체크리스트로 끝내지 않고 성취 흐름으로 보여줍니다.
+- 작은 행동 하나도 보상 단위로 환산해 동기 부여를 강화합니다.
+- 과거 로그는 스냅샷으로 저장되어 행동 템플릿이 바뀌어도 기록이 유지됩니다.
+- 개인용 습관 트래커에 게임적인 보상 감각을 섞어 사용 경험을 더 오래 유지하게 설계했습니다.
+
+## Tech Stack
 
 - React Native
 - Expo
@@ -11,153 +71,41 @@ React Native + Expo + TypeScript로 만든 개인용 성장 트래커 앱입니�
 - React Navigation
 - AsyncStorage
 
-## 핵심 기능
-
-- 온보딩으로 앱 철학과 사용 방식을 소개
-- 홈에서 오늘의 누적 보상금, 목표 진행률, streak, 추천 행동 확인
-- 행동 카테고리별 빠른 체크 및 메모 기록
-- 커스텀 행동 추가/편집/삭제
-- 기록 수정/삭제
-- 히스토리 캘린더와 날짜별 상세 기록
-- streak 및 배지 시스템
-- 월간 누적 보상금, 카테고리별 합계, TOP 3 행동 리포트
-- 다크모드 토글
-- AsyncStorage 기반 로컬 영구 저장
-
-## 프로젝트 폴더 구조
+## Project Structure
 
 ```text
 .
 ├── App.tsx
 ├── app.json
 ├── package.json
-├── tsconfig.json
+├── assets
+│   └── screenshots
 └── src
     ├── components
-    │   ├── ActionCard.tsx
-    │   ├── AmountBarChart.tsx
-    │   ├── AnimatedAmount.tsx
-    │   ├── AppScreen.tsx
-    │   ├── BadgeCard.tsx
-    │   ├── BadgeUnlockModal.tsx
-    │   ├── CalendarGrid.tsx
-    │   ├── Card.tsx
-    │   ├── EmptyState.tsx
-    │   ├── LogItem.tsx
-    │   ├── PrimaryButton.tsx
-    │   └── ProgressBar.tsx
     ├── constants
-    │   ├── badges.ts
-    │   ├── categories.ts
-    │   ├── defaultActions.ts
-    │   └── messages.ts
     ├── context
-    │   └── AppContext.tsx
     ├── navigation
-    │   ├── AppNavigator.tsx
-    │   └── types.ts
     ├── screens
-    │   ├── ActionFormScreen.tsx
-    │   ├── BadgesScreen.tsx
-    │   ├── HistoryScreen.tsx
-    │   ├── HomeScreen.tsx
-    │   ├── LogFormScreen.tsx
-    │   ├── OnboardingScreen.tsx
-    │   ├── ReportsScreen.tsx
-    │   ├── SettingsScreen.tsx
-    │   └── TodayScreen.tsx
     ├── theme
-    │   └── index.ts
     ├── types
-    │   └── models.ts
     └── utils
-        ├── badges.ts
-        ├── date.ts
-        ├── format.ts
-        ├── id.ts
-        └── stats.ts
 ```
 
-## 전체 화면 흐름
+## Getting Started
 
-1. 온보딩
-   앱 목적과 성취 보상 흐름을 이해하고 시작합니다.
-2. 홈
-   오늘의 보상금, 목표 진행률, streak, 추천 행동, 빠른 추가를 확인합니다.
-3. 오늘
-   행동을 빠르게 체크하거나 메모와 함께 상세 기록합니다. 오늘 기록 리스트도 수정/삭제할 수 있습니다.
-4. 행동 추가/편집
-   기본 행동과 커스텀 행동을 관리합니다.
-5. 히스토리
-   월간 캘린더에서 잘한 날과 덜 채운 날을 보고, 날짜별 기록을 확인합니다.
-6. 배지
-   획득한 배지와 잠긴 배지를 함께 보며 다음 목표를 설정합니다.
-7. 리포트
-   이번 달 누적 보상금, 카테고리별 합계, TOP 3 행동, 최고 streak를 확인합니다.
-8. 설정
-   하루 목표, 카테고리, 다크모드, 데이터 초기화를 관리합니다.
-
-## 핵심 상태관리 구조
-
-`src/context/AppContext.tsx`에서 단일 전역 상태를 관리합니다.
-
-- `settings`
-  - `hasCompletedOnboarding`
-  - `themeMode`
-- `goals`
-  - `dailyRewardGoal`
-  - `dailyActionCountGoal`
-- `actions`
-  - 기본 행동 + 사용자 정의 행동
-- `logs`
-  - 행동 기록 스냅샷
-- `badges`
-  - 업적 조건과 해금 상태
-- `customCategories`
-  - 설정에서 추가한 사용자 정의 카테고리
-- `pendingBadgeIds`
-  - 새 배지 모달 표시용 임시 큐
-
-상태는 AsyncStorage에 저장되며, 로그/목표 변경 시 배지와 streak 판단에 필요한 파생 데이터가 다시 계산됩니다.
-
-## 데이터 모델
-
-- `HabitAction`
-  - `id`
-  - `title`
-  - `category`
-  - `reward`
-  - `repeatable`
-  - `dailyLimit`
-  - `icon`
-  - `isDefault`
-- `ActionLog`
-  - `id`
-  - `actionId`
-  - `titleSnapshot`
-  - `rewardSnapshot`
-  - `categorySnapshot`
-  - `memo`
-  - `createdAt`
-- `Badge`
-  - `id`
-  - `title`
-  - `description`
-  - `conditionType`
-  - `conditionValue`
-  - `unlockedAt`
-- `UserGoal`
-  - `dailyRewardGoal`
-  - `dailyActionCountGoal`
-
-## 실행 방법
+### 1. Install dependencies
 
 ```bash
 npm install
+```
+
+### 2. Start Expo
+
+```bash
 npm run start
 ```
 
-추가 실행:
+### 3. Run on each platform
 
 ```bash
 npm run ios
@@ -165,19 +113,21 @@ npm run android
 npm run web
 ```
 
-타입 체크:
+### 4. Type check
 
 ```bash
 npm run typecheck
 ```
 
-## 제품 설계 포인트
+## Data Model
 
-- 보상금은 실제 송금 기능이 아니라 자기 칭찬을 위한 가상 적립금입니다.
-- 홈 화면의 큰 숫자, streak, 추천 행동, 칭찬 문구로 즉각적인 성취감을 줍니다.
-- 월간 리포트에서는 "한 달간 모아온 돈"을 크게 보여 성취 흐름이 직관적으로 느껴지도록 했습니다.
-- 기록은 스냅샷 형태로 저장해, 행동 템플릿이 바뀌어도 과거 기록은 유지됩니다.
+- `settings`: 온보딩 완료 여부, 테마 모드
+- `goals`: 하루 목표 보상금, 하루 목표 행동 수
+- `actions`: 기본 행동과 사용자 정의 행동 템플릿
+- `logs`: 행동 기록 스냅샷
+- `badges`: 업적 조건과 해금 상태
+- `customCategories`: 사용자가 추가한 카테고리
 
-## 참고
+## Note
 
-- 이 앱은 기본 행동 데이터를 포함하고 있어 설치 직후 바로 사용할 수 있습니다.
+앱 안의 금액은 실제 송금이나 자산이 아니라, 스스로의 좋은 선택을 시각화하기 위한 가상 성취 보상금입니다.
